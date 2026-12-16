@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Contact Irakuze Bonheur about the portfolio and current projects.">
+    <title>Contact — Irakuze Bonheur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="../index.html#home" aria-label="Irakuze Bonheur home">IB<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span><span></span><span></span>
+      </button>
+      <nav class="navigation" id="primary-nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="nav-contact" href="contact.html">Say hello <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section-wrap">
+        <p class="eyebrow"><span class="status-dot"></span> Contact</p>
+        <h1>Say hello.<br><span>Share a thought.</span></h1>
+        <p class="page-intro">Questions or feedback about my learning projects are welcome. This form is a visual demo and is not connected to an inbox.</p>
+      </section>
+
+      <section class="contact-page section-wrap section-block">
+        <div class="contact-page-copy">
+          <p class="eyebrow">A note about the form</p>
+          <h2>It’s not live<br><span>just yet.</span></h2>
+          <p>I haven’t connected this portfolio to a message service, so submitting the form won’t send or store your message. I’ve kept that clear rather than pretend it works.</p>
+          <p>When I have a contact address or form service to share, I can add it here.</p>
+        </div>
+        <form class="contact-form contact-form-light">
+          <div class="field-row">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required>
+          </div>
+          <div class="field-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field-row">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What’s on your mind?" required></textarea>
+          </div>
+          <button class="button button-dark" type="submit">Preview form response <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Demo only — your message will not be sent.</p>
+          <p class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="wordmark" href="../index.html#home" aria-label="Irakuze Bonheur home">IB<span>.</span></a>
+      <p>Made with curiosity by Irakuze Bonheur.</p>
+      <a class="back-top" href="../index.html#home">Home ↑</a>
+    </footer>
+  </body>
+</html>

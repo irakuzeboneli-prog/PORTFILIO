@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#f0edff"/>
+  <rect x="70" y="68" width="1060" height="662" rx="18" fill="#1c2940"/>
+  <rect x="94" y="92" width="1012" height="42" rx="8" fill="#2a3a59"/>
+  <circle cx="121" cy="113" r="7" fill="#f28a78"/><circle cx="145" cy="113" r="7" fill="#ffd26b"/><circle cx="169" cy="113" r="7" fill="#80b99f"/>
+  <text x="202" y="119" fill="#e8ecf5" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">INTERVIEW EDIT · ILLUSTRATIVE PREVIEW</text>
+  <rect x="100" y="158" width="680" height="390" rx="10" fill="#dfeaff"/>
+  <rect x="802" y="158" width="304" height="390" rx="10" fill="#293b5c"/>
+  <rect x="822" y="180" width="264" height="158" rx="8" fill="#7898d5"/>
+  <circle cx="953" cy="229" r="32" fill="#f0c4a4"/>
+  <path d="M891 322 Q898 269 953 269 Q1009 269 1017 322Z" fill="#f28a78"/>
+  <text x="832" y="371" fill="#e6ebf7" font-family="Arial,sans-serif" font-size="13" font-weight="700">PREVIEW MONITOR</text>
+  <rect x="822" y="392" width="264" height="2" fill="#54688e"/>
+  <rect x="822" y="415" width="228" height="8" rx="4" fill="#9ba9c4"/>
+  <rect x="822" y="437" width="180" height="8" rx="4" fill="#7183a5"/>
+  <rect x="822" y="474" width="126" height="36" rx="18" fill="#6f58bd"/>
+  <text x="843" y="497" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700">EDIT NOTES</text>
+  <text x="130" y="204" fill="#536b9a" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">INTERVIEW FRAME</text>
+  <circle cx="406" cy="305" r="58" fill="#d5aa89"/>
+  <path d="M322 516 Q333 380 406 379 Q480 380 491 516Z" fill="#315dc7"/>
+  <circle cx="641" cy="326" r="49" fill="#f0c4a4"/>
+  <path d="M569 516 Q577 409 641 408 Q705 409 713 516Z" fill="#80b99f"/>
+  <rect x="98" y="574" width="1008" height="54" rx="8" fill="#2b3c5a"/>
+  <rect x="116" y="585" width="260" height="32" rx="5" fill="#6f58bd"/>
+  <rect x="386" y="585" width="202" height="32" rx="5" fill="#5284e5"/>
+  <rect x="598" y="585" width="230" height="32" rx="5" fill="#80b99f"/>
+  <rect x="838" y="585" width="248" height="32" rx="5" fill="#e0b84c"/>
+  <rect x="98" y="643" width="1008" height="48" rx="8" fill="#2b3c5a"/>
+  <rect x="116" y="652" width="408" height="30" rx="5" fill="#8d7bd0"/>
+  <rect x="534" y="652" width="280" height="30" rx="5" fill="#b189d2"/>
+  <rect x="824" y="652" width="262" height="30" rx="5" fill="#cb7b84"/>
+  <text x="72" y="802" fill="#6f58bd" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">ILLUSTRATIVE PREVIEW — REPLACE WITH A STILL FROM YOUR EDITED INTERVIEW</text>
+</svg>
